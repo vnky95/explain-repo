@@ -1,0 +1,5 @@
+interface:
+  display_name: "Explain Repo"
+  short_description: "Explain an unfamiliar repository like a senior teammate with verified flows and architecture"
+policy:
+  allow_implicit_invocation: true

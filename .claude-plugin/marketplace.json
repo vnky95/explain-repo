@@ -1,0 +1,24 @@
+{
+  "name": "vnky95",
+  "owner": {
+    "name": "Pavan Sharan",
+    "url": "https://github.com/vnky95"
+  },
+  "description": "Senior-level codebase onboarding and architecture explanation skill as an installable plugin.",
+  "plugins": [
+    {
+      "name": "explain-repo",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Explain an unfamiliar repository like a senior teammate with verified file-to-file flows, architecture diagrams, invariants, and a reading order.",
+      "category": "engineering",
+      "keywords": [
+        "agents",
+        "skills",
+        "architecture",
+        "onboarding",
+        "codebase"
+      ]
+    }
+  ]
+}

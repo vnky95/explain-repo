@@ -1,0 +1,26 @@
+{
+  "name": "explain-repo",
+  "version": "1.0.0",
+  "description": "Explain an unfamiliar repository like a senior teammate: annotated repo map, module boundaries, verified file-to-file execution flows, invariants, and reading order.",
+  "author": {
+    "name": "Pavan Sharan",
+    "url": "https://github.com/vnky95"
+  },
+  "homepage": "https://github.com/vnky95/explain-repo",
+  "repository": "https://github.com/vnky95/explain-repo",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "skills",
+    "architecture",
+    "onboarding",
+    "codebase",
+    "documentation",
+    "antigravity",
+    "codex",
+    "claude-code"
+  ],
+  "skills": [
+    "./skills/explain-repo"
+  ]
+}
